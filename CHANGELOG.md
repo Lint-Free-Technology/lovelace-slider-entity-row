@@ -1,3 +1,14 @@
+### [20.0.3-beta.0](https://github.com/Lint-Free-Technology/lovelace-slider-entity-row/compare/v20.0.2...v20.0.3-beta.0) (2026-12-31)
+
+
+### 🐞 Bug Fixes
+
+* Console error this.hass.translationMetadata.translations is undefined in HA 2027.1.0 ([#153](https://github.com/Lint-Free-Technology/lovelace-slider-entity-row/issues/153)) ([53e888d](https://github.com/Lint-Free-Technology/lovelace-slider-entity-row/commit/53e888d1ac2fed3c90cd5affa8c59db42081b2e7)), closes [#151](https://github.com/Lint-Free-Technology/lovelace-slider-entity-row/issues/151)
+
+### ⚙️ Miscellaneous
+
+* Migrate from rollup to rolldown for build ([#152](https://github.com/Lint-Free-Technology/lovelace-slider-entity-row/issues/152)) ([1021392](https://github.com/Lint-Free-Technology/lovelace-slider-entity-row/commit/10213929d44084d5746fd08b8ed017ee7791ecbb))
+
 ### [20.0.2](https://github.com/Lint-Free-Technology/lovelace-slider-entity-row/compare/v20.0.1...v20.0.2) (2026-11-05)
 
 
