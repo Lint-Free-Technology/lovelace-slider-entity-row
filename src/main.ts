@@ -55,6 +55,9 @@ class SliderEntityRow extends LitElement {
 
   async updated() {
     if (!this._slider) return;
+    // ha-slider initializes its direction when connected, so apply overrides
+    // after it has been inserted into the document.
+    this._slider.dir = this.ctrl.dir ?? (document.documentElement.dir || "ltr");
     await this._slider.updateComplete;
     if (this._slider.shadowRoot.querySelector("style.slider-entity-row"))
       return;
@@ -86,13 +89,6 @@ class SliderEntityRow extends LitElement {
           )}
         </hui-warning>
       `;
-
-    const dir =
-      c.dir ??
-      this.hass.translationMetadata.translations[this.hass.language || "en"]
-        .isRTL
-        ? "rtl"
-        : "ltr";
 
     const showSlider =
       c.stateObj.state !== "unavailable" &&
@@ -130,7 +126,6 @@ class SliderEntityRow extends LitElement {
                 .max=${c.max}
                 .step=${c.step}
                 .value=${c.value}
-                .dir=${dir}
                 labeled
                 pin
                 @change=${(ev) =>
